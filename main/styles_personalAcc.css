@@ -1,0 +1,43 @@
+.cabinet {
+    display: flex;
+    min-height: 400px;
+    font-family: Arial, sans-serif;
+}
+
+.sidebar {
+    width: 220px;
+    background: #f5f5f5;
+    padding: 15px;
+    border-right: 1px solid #ddd;
+}
+
+.tab-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    cursor: pointer;
+    margin-bottom: 8px;
+    border: none;
+    background: transparent;
+    text-align: left;
+    font-size: 16px;
+}
+
+.tab-btn.active {
+    background: #e0e0e0;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}

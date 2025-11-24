@@ -1,0 +1,121 @@
+@media screen and (min-width: 769px) and (max-width: 1279px){
+    /*------------HEADER------------*/
+    .header-wrapper{
+        padding: 1.5rem 8rem;
+    }
+    .navigation-list li a {
+        font-size: 1rem;
+    }
+    /*------------MAIN_INFO------------*/
+    .main-section{
+        height: auto;
+    }
+    .main-wrapper {
+        margin: 80px 150px;
+        gap: 22px;
+    }
+
+    .main-wrapper h1 {
+        font-size: 42px;
+        color: white;
+        text-shadow:
+            -1px -1px 0 black,
+            1px -1px 0 black,
+            -1px  1px 0 black,
+            1px  1px 0 black;
+    }
+
+    .main-wrapper p {
+        font-size: 18px;
+        color: #000000;
+        font-weight: bold;
+        text-shadow:
+                -1px -1px 0 #ffffff,
+                1px -1px 0 #ffffff,
+                -1px  1px 0 #ffffff,
+                1px  1px 0 #ffffff;
+    }
+
+    .main-wrapper button {
+        width: 190px;
+        height: 39px;
+    }
+    /*-------------SOON_CONCERTS--------------*/
+    .soon-events {
+        width: 95%;
+    }
+
+    .item {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .button {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .event-section {
+        padding-top: 40px;
+    }
+    /*--------------------BAND_MEMBERS---------------*/
+    .page-member-list{
+        height: auto;
+        padding-bottom: 20px;
+    }
+    .band-members-list {
+        gap: 60px;
+    }
+
+    .band-member img {
+        max-width: 240px;
+    }
+
+    .band-member p {
+        font-size: 12px;
+    }
+    /*----------BAND_HISTORY----------*/
+    .band-history {
+        padding: 40px 50px;
+    }
+
+    .history-text {
+        width: 95%;
+        font-size: 14px;
+    }
+
+    .history-text h4 {
+        font-size: 28px;
+    }
+
+    .history-img {
+        width: 34%;
+    }
+    /*-------CONTACTS-------*/
+    .contact-us-wrapper {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+    .contact-form{
+        margin: auto;
+    }
+
+    .btn {
+        align-self: start;
+    }
+
+    .map-box {
+        max-width: 450px;
+    }
+    /*--------------FOOTER----------*/
+    .footer-wrapper {
+        flex-direction: row;
+        justify-content: space-between;
+        max-width: 95%;
+        margin: 0 auto;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+}

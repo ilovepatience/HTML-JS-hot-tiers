@@ -1,0 +1,135 @@
+@media screen and (min-width: 481px) and (max-width: 767px) {
+    /*------------HEADER------------*/
+    .header-wrapper {
+        padding: 1rem 3rem;
+    }
+    .navigation-list{
+             gap: 1rem;
+    }
+    .navigation-list li a {
+        font-size: 1rem;
+    }
+    /*------------MAIN_INFO------------*/
+    .main-section{
+        height: auto;
+    }
+    .main-wrapper{
+        margin: 70px 50px;
+        gap: 20px;
+        text-align: center;
+        align-items: center;
+        height: auto;
+    }
+    .main-wrapper h1{
+        font-size: 36px;
+        color: white;
+        text-shadow:
+                -1px -1px 0 black,
+                1px -1px 0 black,
+                -1px  1px 0 black,
+                1px  1px 0 black;
+    }
+    .main-wrapper p{
+        font-size: 16px;
+        color: #000000;
+        font-weight: bold;
+        text-shadow:
+                -1px -1px 0 #ffffff,
+                1px -1px 0 #ffffff,
+                -1px  1px 0 #ffffff,
+                1px  1px 0 #ffffff;
+    }
+    .main-wrapper button{
+        width: 180px;
+        height: 40px;
+
+    }
+    /*-------------SOON_CONCERTS--------------*/
+    .soon-events {
+        width: 90%;
+    }
+
+    .item {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .button {
+        width: 90%;
+        padding: 9px;
+        font-size: 13px;
+    }
+
+    .event-section {
+        padding-top: 30px;
+    }
+    /*--------------------BAND_MEMBERS---------------*/
+    .page-member-list{
+        height: auto;
+        padding-bottom: 20px;
+    }
+    .band-members-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .band-member img {
+        max-width: 220px;
+    }
+
+    .band-member p {
+        font-size: 11px;
+    }
+    /*----------BAND_HISTORY----------*/
+    .band-history {
+        flex-direction: column;
+        padding: 30px 20px;
+        align-items: center;
+    }
+
+    .history-text {
+        width: 90%;
+        font-size: 13px;
+    }
+
+    .history-text h4 {
+        font-size: 26px;
+        text-align: center;
+    }
+
+    .history-img {
+        float: none;
+        width: 100%;
+    }
+    /*-------CONTACTS-------*/
+    .contact-us-wrapper {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .name-email-wrapper {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .btn {
+        width: 50%;
+        align-self: center;
+    }
+
+    .map-box {
+        max-width: 90%;
+        margin: 0 auto;
+    }
+    /*--------------FOOTER----------*/
+    .footer-wrapper {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-links {
+        gap: 10px;
+    }
+}
